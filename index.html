@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow | Live Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <h2>☁️ WeatherNow</h2>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#weatherSection">Weather</a>
+                <a href="#about">About</a>
+            </div>
+
+            <div class="sun-icon">☀</div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="tag">🌍 LIVE WEATHER EXPERIENCE</span>
+
+                <h1>
+                    Get Live
+                    <span>Weather</span>
+                    Updates
+                </h1>
+
+                <p class="subtitle">
+                    Plan your day with accurate weather
+                    information from anywhere in the world.
+                </p>
+
+                <!-- Search -->
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Search for a city..."
+                    >
+                    <button id="searchBtn">⌕</button>
+                </div>
+
+                <p id="message"></p>
+
+                <div class="features">
+                    <span>🌐 Global</span>
+                    <span>⚡ Real-time</span>
+                    <span>📱 Responsive</span>
+                </div>
+
+            </div>
+
+            <!-- Weather Card -->
+            <main id="weatherSection" class="hidden">
+
+                <div class="weather-card">
+
+                    <div class="location">
+                        <div>
+                            <h2 id="cityName">Dehradun</h2>
+                            <p id="date">Live Weather</p>
+                        </div>
+                        <span>📍</span>
+                    </div>
+
+                    <div class="main-weather">
+                        <span id="weatherIcon">☀️</span>
+
+                        <div>
+                            <h1 id="temperature">--°C</h1>
+                            <p id="description">Clear Sky</p>
+                        </div>
+                    </div>
+
+                    <p id="feelsLike">Feels like --°C</p>
+
+                    <div class="details">
+
+                        <div class="detail-box">
+                            <span>💧</span>
+                            <p>Humidity</p>
+                            <h3 id="humidity">--%</h3>
+                        </div>
+
+                        <div class="detail-box">
+                            <span>💨</span>
+                            <p>Wind</p>
+                            <h3 id="wind">-- km/h</h3>
+                        </div>
+
+                    </div>
+
+                    <div class="precipitation">
+                        🌧️ Precipitation
+                        <strong id="rain">-- mm</strong>
+                    </div>
+
+                </div>
+
+            </main>
+
+        </section>
+
+        <!-- Forecast -->
+        <section class="forecast-section">
+
+            <h2>5-Day Weather Forecast</h2>
+
+            <p>Stay prepared for the days ahead.</p>
+
+            <div id="forecast" class="forecast-grid"></div>
+
+        </section>
+
+        <!-- About -->
+        <footer id="about">
+            <h3>WeatherNow</h3>
+            <p>Weather information powered by Open-Meteo API.</p>
+            <a href="https://open-meteo.com/" target="_blank">
+                Weather Data Source
+            </a>
+            <p class="copyright">
+                © 2026 WeatherNow. All rights reserved.
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
